@@ -6,7 +6,7 @@ brew tap homebrew/science
 statistics, images
 ```
 ## Graphics Solutions
-- using gnuplot
+- using gnuplot [default, with gui support]
   + install AquaTerm:
     `brew install Caskroom/cask/aquaterm`
   + install octave:
