@@ -3,7 +3,7 @@ brew tap homebrew/science
 ```
 ## External Packages
 ```
-statistics, images
+statistics, image
 ```
 ## Graphics Solutions
 - using gnuplot [default, with gui support]
