@@ -10,4 +10,4 @@ brew tap homebrew/science
   + install octave:
     `brew reinstall octave --with-aquaterm`
   + install gnuplot
-    `brew reinstall gnuplot --with-aquaterm
+    `brew reinstall gnuplot --with-aquaterm`
