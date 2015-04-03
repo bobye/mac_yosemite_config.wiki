@@ -16,3 +16,5 @@ statistics, images
 - native graphics fltk
   + install octave: 
     `brew reinstall octave --with-native-graphics`
+  + known bugs:
+     [bugs-43968](http://savannah.gnu.org/bugs/?43968)
