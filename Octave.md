@@ -2,7 +2,9 @@
 brew tap homebrew/science
 ```
 ## External Packages
-
+```
+statistics, images
+```
 ## Graphics Solutions
 - using gnuplot
   + install AquaTerm:
