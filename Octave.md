@@ -17,4 +17,5 @@ statistics, images
   + install octave: 
     `brew reinstall octave --with-native-graphics`
   + known bugs:
-     [bugs-43968](http://savannah.gnu.org/bugs/?43968)
+     * [43968](http://savannah.gnu.org/bugs/?43968)
+     * [41141](http://savannah.gnu.org/bugs/?41141)
