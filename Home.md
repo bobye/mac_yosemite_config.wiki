@@ -5,3 +5,4 @@ Welcome to the mac_yosemite_config wiki!
 - [octave](octave)
 - sbt
 - python
+- opencv
