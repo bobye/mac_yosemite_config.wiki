@@ -2,6 +2,6 @@ Welcome to the mac_yosemite_config wiki!
 
 - gcc
 - BLAS,LAPACK
-- [Octave](octave)
+- [octave](octave)
 - sbt
 - python
