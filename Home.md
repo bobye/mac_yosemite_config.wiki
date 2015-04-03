@@ -4,5 +4,5 @@ Welcome to the mac_yosemite_config wiki!
 - BLAS,LAPACK
 - [octave](octave)
 - sbt
-- python
+- [python](python)
 - opencv
